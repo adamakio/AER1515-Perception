@@ -1,0 +1,59 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Sensitive files
+titan-data.pem
+
+# Instructor / registration materials
+AER1515-6-Registration.pdf
+AER_1515_Project_Instructions.pdf
+HondaPaper.pdf
+AER1515 Syllabus.pdf
+Lectures/
+
+# Duplicate / draft files
+AER1515_Initial_Results_ZouhairHamaimou_1004891986.pdf
+AER1515_Proposal_ZouhairHamaimou_WayneLu copy.pdf
+
+# Final project lives in its own repo
+titan_data/
+
+# Loose root-level generated files
+AER1515_A2_ZouhairHamaimou_1004891986.zip
+33eef09a-9041-416f-a795-af25622fc077.png
+AER1515_model.png
+detector_overlay_gt_y11n_y11n01_y11l.png
+Training loss and accuracy over time.png
+training_loss_accuracy.png
+pedestrian_intent_datasets.xlsx
+04_train.py
+
+# Presentation files
+AER1515_Presentation/
+aer1515_presentation_ZouhairHamaimou.mp4
+
+# Assignment 1 — exclude duplicate starter-code folder and dataset
+Assignment 1/__MACOSX/
+Assignment 1/assignment1_student_version/
+Assignment 1/AER1515_Assignment1_2025.pdf
+assignment1_student_version/AnimalFace/
+assignment1_student_version/code/model.pt
+
+# Assignment 2 — exclude generated results
+assignment2/Feature_Matching_Correspondence/results/
+assignment2/Point_Cloud_Registration/results/
+assignment2/AER1515_Assignment2_2025.pdf
+
+# Assignment 3 — exclude large weights, datasets, and generated outputs
+assignment3_student_version/yolo/yolov3.weights
+assignment3_student_version/data/
+assignment3_student_version/AER1515_Assignment3.pdf
+assignment3_student_version/tree.txt
+assignment3_student_version/part1_additional_output/

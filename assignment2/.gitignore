@@ -1,0 +1,17 @@
+# Training/test image data (too large for repo)
+Feature_Matching_Correspondence/training/
+Feature_Matching_Correspondence/test/
+
+# Generated results
+Feature_Matching_Correspondence/results/
+Point_Cloud_Registration/results/
+
+# Instructor materials
+AER1515_Assignment2_2025.pdf
+
+# Misc
+*.png
+*.txt
+__pycache__/
+.venv/
+.mypy_cache/
